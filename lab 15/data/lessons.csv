@@ -1,0 +1,12 @@
+lesson_id,teacher_id,duration_minutes,work_type
+101,1,360,lecture
+102,1,240,practice
+103,1,480,consultation
+104,2,300,lecture
+105,2,240,practice
+106,3,600,lecture
+107,3,480,practice
+108,4,360,consultation
+109,5,540,lecture
+110,5,540,practice
+111,2,240,seminar
